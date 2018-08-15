@@ -1,6 +1,8 @@
 # Python Notes
 
-
+### Time Series Data
+df['Close'].resample('A').mean()  
+**More notes from home should be added here**
 
 #### <u>Used following links to get a understanding of Markdown script:  </u>
 [Emoji Cheatsheet](https://www.webfx.com/tools/emoji-cheat-sheet)
